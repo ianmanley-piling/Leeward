@@ -1,0 +1,8080 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.90532,
+          -36.75019
+        ]
+      },
+      "properties": {
+        "name_id": 15130,
+        "name": "Administration Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.747827,
+          -36.432123
+        ]
+      },
+      "properties": {
+        "name_id": 59420,
+        "name": "Algies Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.437727,
+          -36.269647
+        ]
+      },
+      "properties": {
+        "name_id": 15335,
+        "name": "Allom Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.84075,
+          -36.368
+        ]
+      },
+      "properties": {
+        "name_id": 15419,
+        "name": "Anchor Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.197672,
+          -36.758527
+        ]
+      },
+      "properties": {
+        "name_id": 15468,
+        "name": "Anita Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.047,
+          -36.800639
+        ]
+      },
+      "properties": {
+        "name_id": 15500,
+        "name": "Anzac Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.159592,
+          -36.866129
+        ]
+      },
+      "properties": {
+        "name_id": 15565,
+        "name": "Apuapu Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.750151,
+          -36.641779
+        ]
+      },
+      "properties": {
+        "name_id": 15709,
+        "name": "Arkles Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.811447,
+          -36.600571
+        ]
+      },
+      "properties": {
+        "name_id": 15719,
+        "name": "Army Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.456583,
+          -36.775167
+        ]
+      },
+      "properties": {
+        "name_id": 15738,
+        "name": "Aropawa Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.164556,
+          -36.82025
+        ]
+      },
+      "properties": {
+        "name_id": 15745,
+        "name": "Arran Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.103981,
+          -36.835003
+        ]
+      },
+      "properties": {
+        "name_id": 15880,
+        "name": "Awaawaroa Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.16381,
+          -36.803322
+        ]
+      },
+      "properties": {
+        "name_id": 15927,
+        "name": "Awakiriapa Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.480583,
+          -36.209528
+        ]
+      },
+      "properties": {
+        "name_id": 15939,
+        "name": "Awana Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.71245,
+          -36.833968
+        ]
+      },
+      "properties": {
+        "name_id": 56197,
+        "name": "Back Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.743194,
+          -36.497417
+        ]
+      },
+      "properties": {
+        "name_id": 16491,
+        "name": "Big Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.773679,
+          -36.432426
+        ]
+      },
+      "properties": {
+        "name_id": 475,
+        "name": "Blanket Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.43094,
+          -36.266675
+        ]
+      },
+      "properties": {
+        "name_id": 16829,
+        "name": "Blind Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.705714,
+          -36.930338
+        ]
+      },
+      "properties": {
+        "name_id": 58395,
+        "name": "Blockhouse Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.670944,
+          -36.797778
+        ]
+      },
+      "properties": {
+        "name_id": 17009,
+        "name": "Bomb Bay",
+        "status": "Unofficial Replaced",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.83075,
+          -36.423528
+        ]
+      },
+      "properties": {
+        "name_id": 17012,
+        "name": "Bon Accord Harbour",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.860362,
+          -36.443615
+        ]
+      },
+      "properties": {
+        "name_id": 49702,
+        "name": "Bosanquet Bay",
+        "status": "Unofficial Replaced",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.860362,
+          -36.443615
+        ]
+      },
+      "properties": {
+        "name_id": 543,
+        "name": "Bostaquet Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.907694,
+          -37.069389
+        ]
+      },
+      "properties": {
+        "name_id": 17063,
+        "name": "Bottle Top Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.879696,
+          -36.768999
+        ]
+      },
+      "properties": {
+        "name_id": 17068,
+        "name": "Boulder Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.324028,
+          -36.222639
+        ]
+      },
+      "properties": {
+        "name_id": 17162,
+        "name": "Bowling Alley Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.322278,
+          -36.170028
+        ]
+      },
+      "properties": {
+        "name_id": 17188,
+        "name": "Bradshaw Cove",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.671313,
+          -36.803627
+        ]
+      },
+      "properties": {
+        "name_id": 17278,
+        "name": "Brickbat Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.490472,
+          -36.779611
+        ]
+      },
+      "properties": {
+        "name_id": 17279,
+        "name": "Brickfield Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.712708,
+          -36.472497
+        ]
+      },
+      "properties": {
+        "name_id": 627,
+        "name": "Brownes Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.203722,
+          -36.841556
+        ]
+      },
+      "properties": {
+        "name_id": 17448,
+        "name": "Bryants Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.708937,
+          -36.817518
+        ]
+      },
+      "properties": {
+        "name_id": 59366,
+        "name": "Buffalo Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.779361,
+          -36.637917
+        ]
+      },
+      "properties": {
+        "name_id": 17538,
+        "name": "Bumper Cove",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.876889,
+          -36.443861
+        ]
+      },
+      "properties": {
+        "name_id": 17551,
+        "name": "Burgess Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.463593,
+          -36.622295
+        ]
+      },
+      "properties": {
+        "name_id": 59832,
+        "name": "Cabbage Bay",
+        "status": "Unofficial Replaced",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.987583,
+          -36.803583
+        ]
+      },
+      "properties": {
+        "name_id": 17703,
+        "name": "Cable Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.195763,
+          -36.809265
+        ]
+      },
+      "properties": {
+        "name_id": 17704,
+        "name": "Cable Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.131687,
+          -36.767149
+        ]
+      },
+      "properties": {
+        "name_id": 17710,
+        "name": "Cactus Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.954473,
+          -36.81402
+        ]
+      },
+      "properties": {
+        "name_id": 58399,
+        "name": "Calypso Bay / \u014ctamarau Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.766272,
+          -36.430783
+        ]
+      },
+      "properties": {
+        "name_id": 739,
+        "name": "Camp Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.763955,
+          -36.745897
+        ]
+      },
+      "properties": {
+        "name_id": 56119,
+        "name": "Campbells Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.124361,
+          -36.766833
+        ]
+      },
+      "properties": {
+        "name_id": 18009,
+        "name": "Carey Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.471222,
+          -36.519
+        ]
+      },
+      "properties": {
+        "name_id": 18010,
+        "name": "Carey Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.768998,
+          -36.760315
+        ]
+      },
+      "properties": {
+        "name_id": 56120,
+        "name": "Castor Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.672962,
+          -36.792107
+        ]
+      },
+      "properties": {
+        "name_id": 18176,
+        "name": "Catalina Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.789819,
+          -36.827839
+        ]
+      },
+      "properties": {
+        "name_id": 824,
+        "name": "Cathedral Cove",
+        "status": "Official Assigned",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.480464,
+          -36.334796
+        ]
+      },
+      "properties": {
+        "name_id": 18246,
+        "name": "Cecilia Sudden Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.190028,
+          -36.836778
+        ]
+      },
+      "properties": {
+        "name_id": 18305,
+        "name": "Chamberlains Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.686516,
+          -36.801828
+        ]
+      },
+      "properties": {
+        "name_id": 18329,
+        "name": "Charcoal Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.727028,
+          -36.819611
+        ]
+      },
+      "properties": {
+        "name_id": 18385,
+        "name": "Chelsea Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.899346,
+          -36.604096
+        ]
+      },
+      "properties": {
+        "name_id": 888,
+        "name": "Chinaman Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.795361,
+          -36.384889
+        ]
+      },
+      "properties": {
+        "name_id": 18449,
+        "name": "Christian Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.98927,
+          -36.793081
+        ]
+      },
+      "properties": {
+        "name_id": 18468,
+        "name": "Church Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.113603,
+          -36.8405
+        ]
+      },
+      "properties": {
+        "name_id": 18478,
+        "name": "Circular Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.778749,
+          -36.606404
+        ]
+      },
+      "properties": {
+        "name_id": 18678,
+        "name": "Coal Mine Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.830271,
+          -36.792351
+        ]
+      },
+      "properties": {
+        "name_id": 955,
+        "name": "Coast Guard Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.951111,
+          -36.899583
+        ]
+      },
+      "properties": {
+        "name_id": 18719,
+        "name": "Cockle Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.463593,
+          -36.622295
+        ]
+      },
+      "properties": {
+        "name_id": 983,
+        "name": "Colville Bay",
+        "status": "Official Assigned",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.163637,
+          -36.828234
+        ]
+      },
+      "properties": {
+        "name_id": 18857,
+        "name": "Connells Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.742306,
+          -36.83125
+        ]
+      },
+      "properties": {
+        "name_id": 18888,
+        "name": "Cooks Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.400056,
+          -36.252564
+        ]
+      },
+      "properties": {
+        "name_id": 18931,
+        "name": "Copper Mine Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.791389,
+          -36.604694
+        ]
+      },
+      "properties": {
+        "name_id": 18942,
+        "name": "Coralie Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.475263,
+          -36.787104
+        ]
+      },
+      "properties": {
+        "name_id": 18965,
+        "name": "Coromandel Harbour",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.703749,
+          -36.448725
+        ]
+      },
+      "properties": {
+        "name_id": 1039,
+        "name": "Cowan Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.703749,
+          -36.448725
+        ]
+      },
+      "properties": {
+        "name_id": 49770,
+        "name": "Cowans Bay",
+        "status": "Unofficial Replaced",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.164583,
+          -36.814917
+        ]
+      },
+      "properties": {
+        "name_id": 19032,
+        "name": "Cowes Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.723545,
+          -36.850274
+        ]
+      },
+      "properties": {
+        "name_id": 19040,
+        "name": "Coxs Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.857194,
+          -36.945083
+        ]
+      },
+      "properties": {
+        "name_id": 19218,
+        "name": "Curlew Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.737474,
+          -36.5035
+        ]
+      },
+      "properties": {
+        "name_id": 1099,
+        "name": "Dairy Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.655639,
+          -36.957694
+        ]
+      },
+      "properties": {
+        "name_id": 19357,
+        "name": "Davies Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.165833,
+          -36.810944
+        ]
+      },
+      "properties": {
+        "name_id": 19381,
+        "name": "Days Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.091568,
+          -36.838406
+        ]
+      },
+      "properties": {
+        "name_id": 19404,
+        "name": "Deadmans Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.828577,
+          -36.437265
+        ]
+      },
+      "properties": {
+        "name_id": 19680,
+        "name": "Dispute Cove",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.766435,
+          -36.754654
+        ]
+      },
+      "properties": {
+        "name_id": 19818,
+        "name": "Double Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.700092,
+          -35.964978
+        ]
+      },
+      "properties": {
+        "name_id": 1269,
+        "name": "Dragon Mouth Cove",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.372757,
+          -36.657665
+        ]
+      },
+      "properties": {
+        "name_id": 20271,
+        "name": "Elephant Cove",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.914528,
+          -36.792556
+        ]
+      },
+      "properties": {
+        "name_id": 20347,
+        "name": "Emu Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.033563,
+          -36.776726
+        ]
+      },
+      "properties": {
+        "name_id": 20353,
+        "name": "Enclosure Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.783778,
+          -36.438333
+        ]
+      },
+      "properties": {
+        "name_id": 20500,
+        "name": "Fairchild Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.327111,
+          -36.524054
+        ]
+      },
+      "properties": {
+        "name_id": 20556,
+        "name": "Fantail Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.81675,
+          -36.432444
+        ]
+      },
+      "properties": {
+        "name_id": 20570,
+        "name": "Farmer Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.738306,
+          -36.934417
+        ]
+      },
+      "properties": {
+        "name_id": 20585,
+        "name": "Faulkner Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.192317,
+          -36.901345
+        ]
+      },
+      "properties": {
+        "name_id": 20698,
+        "name": "First Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.410963,
+          -37.076488
+        ]
+      },
+      "properties": {
+        "name_id": 20708,
+        "name": "Firth of Thames",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland, North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.895009,
+          -36.59935
+        ]
+      },
+      "properties": {
+        "name_id": 1506,
+        "name": "Fisherman Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.694889,
+          -36.816944
+        ]
+      },
+      "properties": {
+        "name_id": 20736,
+        "name": "Fitzpatrick Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.72402,
+          -36.831421
+        ]
+      },
+      "properties": {
+        "name_id": 56199,
+        "name": "Flaxmill Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.390389,
+          -36.474722
+        ]
+      },
+      "properties": {
+        "name_id": 20840,
+        "name": "Fletcher Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.706585,
+          -36.927295
+        ]
+      },
+      "properties": {
+        "name_id": 61722,
+        "name": "Flounder Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.943011,
+          -36.724627
+        ]
+      },
+      "properties": {
+        "name_id": 20979,
+        "name": "Fowlhouse Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.758333,
+          -36.84
+        ]
+      },
+      "properties": {
+        "name_id": 21058,
+        "name": "Freemans Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.383065,
+          -36.253137
+        ]
+      },
+      "properties": {
+        "name_id": 1600,
+        "name": "French Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.666972,
+          -36.950389
+        ]
+      },
+      "properties": {
+        "name_id": 21066,
+        "name": "French Bay / Otitori Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.19543,
+          -36.775683
+        ]
+      },
+      "properties": {
+        "name_id": 21180,
+        "name": "Garden Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.13645,
+          -36.765397
+        ]
+      },
+      "properties": {
+        "name_id": 21182,
+        "name": "Garden Cove",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.892778,
+          -36.771417
+        ]
+      },
+      "properties": {
+        "name_id": 21192,
+        "name": "Gardiner Gap",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.796569,
+          -36.831821
+        ]
+      },
+      "properties": {
+        "name_id": 1649,
+        "name": "Gemstone Bay",
+        "status": "Official Assigned",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.328869,
+          -36.51054
+        ]
+      },
+      "properties": {
+        "name_id": 21492,
+        "name": "Goat Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.46394,
+          -36.7322
+        ]
+      },
+      "properties": {
+        "name_id": 21542,
+        "name": "Golden Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.762292,
+          -36.438623
+        ]
+      },
+      "properties": {
+        "name_id": 21565,
+        "name": "Goldsworthy Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.75428,
+          -36.931033
+        ]
+      },
+      "properties": {
+        "name_id": 21744,
+        "name": "Grannys Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.168354,
+          -36.879265
+        ]
+      },
+      "properties": {
+        "name_id": 21802,
+        "name": "Green Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.689144,
+          -36.932534
+        ]
+      },
+      "properties": {
+        "name_id": 21801,
+        "name": "Green Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.942701,
+          -36.722368
+        ]
+      },
+      "properties": {
+        "name_id": 21848,
+        "name": "Greenbush Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.904329,
+          -36.874554
+        ]
+      },
+      "properties": {
+        "name_id": 22048,
+        "name": "Half Moon Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.484472,
+          -36.166611
+        ]
+      },
+      "properties": {
+        "name_id": 22219,
+        "name": "Harataonga Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.566528,
+          -36.675833
+        ]
+      },
+      "properties": {
+        "name_id": 56332,
+        "name": "Harataunga",
+        "status": "Unofficial Collected",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.933139,
+          -36.626472
+        ]
+      },
+      "properties": {
+        "name_id": 22388,
+        "name": "Hauraki Gulf",
+        "status": "Unofficial Replaced",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.933139,
+          -36.626472
+        ]
+      },
+      "properties": {
+        "name_id": 54538,
+        "name": "Hauraki Gulf / T\u012bkapa Moana",
+        "status": "Official Altered",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.025491,
+          -36.780127
+        ]
+      },
+      "properties": {
+        "name_id": 22546,
+        "name": "Hekerua Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.727667,
+          -36.843724
+        ]
+      },
+      "properties": {
+        "name_id": 22642,
+        "name": "Herne Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.654108,
+          -36.960418
+        ]
+      },
+      "properties": {
+        "name_id": 22648,
+        "name": "Herrings Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.760833,
+          -36.928528
+        ]
+      },
+      "properties": {
+        "name_id": 22781,
+        "name": "Hillsborough Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.788566,
+          -36.624206
+        ]
+      },
+      "properties": {
+        "name_id": 22855,
+        "name": "Hobbs Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.794222,
+          -36.85825
+        ]
+      },
+      "properties": {
+        "name_id": 22857,
+        "name": "Hobson Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.732558,
+          -36.841194
+        ]
+      },
+      "properties": {
+        "name_id": 22939,
+        "name": "Home Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.948946,
+          -36.726157
+        ]
+      },
+      "properties": {
+        "name_id": 22938,
+        "name": "Home Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.930194,
+          -36.768222
+        ]
+      },
+      "properties": {
+        "name_id": 22937,
+        "name": "Home Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.933604,
+          -36.810116
+        ]
+      },
+      "properties": {
+        "name_id": 49909,
+        "name": "Home Bay",
+        "status": "Unofficial Replaced",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.172806,
+          -36.746278
+        ]
+      },
+      "properties": {
+        "name_id": 23006,
+        "name": "Hooks Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.775956,
+          -36.748747
+        ]
+      },
+      "properties": {
+        "name_id": 23119,
+        "name": "Horseshoe Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.426972,
+          -36.852806
+        ]
+      },
+      "properties": {
+        "name_id": 23194,
+        "name": "Howell Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.708806,
+          -36.492694
+        ]
+      },
+      "properties": {
+        "name_id": 23225,
+        "name": "Huawai Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.820268,
+          -36.740419
+        ]
+      },
+      "properties": {
+        "name_id": 23305,
+        "name": "Humbug Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.014028,
+          -36.802667
+        ]
+      },
+      "properties": {
+        "name_id": 23390,
+        "name": "Huruhi Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.770365,
+          -36.596466
+        ]
+      },
+      "properties": {
+        "name_id": 23391,
+        "name": "Huruhi Harbour",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.179417,
+          -36.775028
+        ]
+      },
+      "properties": {
+        "name_id": 23417,
+        "name": "Huse Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.042023,
+          -36.819461
+        ]
+      },
+      "properties": {
+        "name_id": 22836,
+        "name": "H\u012btapa Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.690052,
+          -36.809108
+        ]
+      },
+      "properties": {
+        "name_id": 23581,
+        "name": "Island Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.897361,
+          -36.783139
+        ]
+      },
+      "properties": {
+        "name_id": 23623,
+        "name": "Islington Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.43208,
+          -36.277945
+        ]
+      },
+      "properties": {
+        "name_id": 2222,
+        "name": "Jack Ryan Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.715039,
+          -36.494035
+        ]
+      },
+      "properties": {
+        "name_id": 2242,
+        "name": "Jamieson Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.652556,
+          -36.963694
+        ]
+      },
+      "properties": {
+        "name_id": 23770,
+        "name": "Jenkins Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.821861,
+          -36.377472
+        ]
+      },
+      "properties": {
+        "name_id": 23849,
+        "name": "Jones Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.789656,
+          -36.848759
+        ]
+      },
+      "properties": {
+        "name_id": 23897,
+        "name": "Judges Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.355639,
+          -36.182139
+        ]
+      },
+      "properties": {
+        "name_id": 24033,
+        "name": "Kaiarara Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.069955,
+          -36.834743
+        ]
+      },
+      "properties": {
+        "name_id": 24127,
+        "name": "Kaikuku Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.71245,
+          -36.833968
+        ]
+      },
+      "properties": {
+        "name_id": 58211,
+        "name": "Kaiwaka",
+        "status": "Unofficial Original M\u0101ori Name",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.34925,
+          -36.151111
+        ]
+      },
+      "properties": {
+        "name_id": 24565,
+        "name": "Karaka Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.877889,
+          -36.848028
+        ]
+      },
+      "properties": {
+        "name_id": 24563,
+        "name": "Karaka Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.736917,
+          -36.654022
+        ]
+      },
+      "properties": {
+        "name_id": 24654,
+        "name": "Karepiro Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.157902,
+          -36.795406
+        ]
+      },
+      "properties": {
+        "name_id": 24688,
+        "name": "Karipaka Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.350278,
+          -36.118889
+        ]
+      },
+      "properties": {
+        "name_id": 24720,
+        "name": "Katherine Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.05451,
+          -36.819805
+        ]
+      },
+      "properties": {
+        "name_id": 50000,
+        "name": "Kauakarau Bay",
+        "status": "Unofficial Replaced",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.063968,
+          -36.828165
+        ]
+      },
+      "properties": {
+        "name_id": 24760,
+        "name": "Kauaroa Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.115531,
+          -36.941953
+        ]
+      },
+      "properties": {
+        "name_id": 24786,
+        "name": "Kauri Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.15744,
+          -36.948006
+        ]
+      },
+      "properties": {
+        "name_id": 24832,
+        "name": "Kawakawa Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.765194,
+          -36.412389
+        ]
+      },
+      "properties": {
+        "name_id": 24850,
+        "name": "Kawau Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.707954,
+          -36.825152
+        ]
+      },
+      "properties": {
+        "name_id": 24931,
+        "name": "Kendall Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.566528,
+          -36.675833
+        ]
+      },
+      "properties": {
+        "name_id": 24938,
+        "name": "Kennedy Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.478303,
+          -36.736278
+        ]
+      },
+      "properties": {
+        "name_id": 59383,
+        "name": "Kikowhakarere Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.420455,
+          -36.868028
+        ]
+      },
+      "properties": {
+        "name_id": 2512,
+        "name": "Kirita Bay",
+        "status": "Official Assigned",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.351306,
+          -36.202167
+        ]
+      },
+      "properties": {
+        "name_id": 25196,
+        "name": "Kiwiriki Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.448492,
+          -36.151322
+        ]
+      },
+      "properties": {
+        "name_id": 25364,
+        "name": "Komahunga Bay / Mona Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.461639,
+          -36.726111
+        ]
+      },
+      "properties": {
+        "name_id": 25473,
+        "name": "Koputauaki Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.491111,
+          -36.188917
+        ]
+      },
+      "properties": {
+        "name_id": 25524,
+        "name": "Korotiti Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.05451,
+          -36.819805
+        ]
+      },
+      "properties": {
+        "name_id": 2594,
+        "name": "Kuakarau Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.527243,
+          -37.12555
+        ]
+      },
+      "properties": {
+        "name_id": 2604,
+        "name": "Kuranui Bay",
+        "status": "Official Assigned",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.86299,
+          -36.843753
+        ]
+      },
+      "properties": {
+        "name_id": 25737,
+        "name": "Ladies Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.202028,
+          -36.8146
+        ]
+      },
+      "properties": {
+        "name_id": 25738,
+        "name": "Ladies Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.820028,
+          -36.434528
+        ]
+      },
+      "properties": {
+        "name_id": 25749,
+        "name": "Ladys Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.738165,
+          -36.493165
+        ]
+      },
+      "properties": {
+        "name_id": 2625,
+        "name": "Lagoon Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.783583,
+          -36.4415
+        ]
+      },
+      "properties": {
+        "name_id": 26328,
+        "name": "Landing Block",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.69891,
+          -35.96262
+        ]
+      },
+      "properties": {
+        "name_id": 2816,
+        "name": "Lighthouse Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.650347,
+          -36.805045
+        ]
+      },
+      "properties": {
+        "name_id": 26508,
+        "name": "Limeburners Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.546306,
+          -36.601861
+        ]
+      },
+      "properties": {
+        "name_id": 26586,
+        "name": "Little Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.118664,
+          -36.846448
+        ]
+      },
+      "properties": {
+        "name_id": 26585,
+        "name": "Little Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.741974,
+          -36.820328
+        ]
+      },
+      "properties": {
+        "name_id": 26695,
+        "name": "Little Shoal Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.788194,
+          -36.3355
+        ]
+      },
+      "properties": {
+        "name_id": 26667,
+        "name": "Little \u014cmaha Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.732444,
+          -36.828222
+        ]
+      },
+      "properties": {
+        "name_id": 26782,
+        "name": "Lonely Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.38843,
+          -36.255414
+        ]
+      },
+      "properties": {
+        "name_id": 2904,
+        "name": "Long Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.473444,
+          -36.7475
+        ]
+      },
+      "properties": {
+        "name_id": 26786,
+        "name": "Long Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.751306,
+          -36.681361
+        ]
+      },
+      "properties": {
+        "name_id": 26785,
+        "name": "Long Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.516083,
+          -37.090417
+        ]
+      },
+      "properties": {
+        "name_id": 26908,
+        "name": "Loughlins Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.710401,
+          -36.928384
+        ]
+      },
+      "properties": {
+        "name_id": 2972,
+        "name": "Lynfield Cove",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.057209,
+          -36.883844
+        ]
+      },
+      "properties": {
+        "name_id": 27120,
+        "name": "Magazine Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.720363,
+          -36.452788
+        ]
+      },
+      "properties": {
+        "name_id": 27201,
+        "name": "Mahurangi Harbour",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.757677,
+          -36.738777
+        ]
+      },
+      "properties": {
+        "name_id": 3017,
+        "name": "Mairangi Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.460889,
+          -36.769333
+        ]
+      },
+      "properties": {
+        "name_id": 27365,
+        "name": "Makariri Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.158611,
+          -36.788556
+        ]
+      },
+      "properties": {
+        "name_id": 27522,
+        "name": "Man o'War Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.432389,
+          -36.847861
+        ]
+      },
+      "properties": {
+        "name_id": 27528,
+        "name": "Manaia Harbour",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.374181,
+          -36.249863
+        ]
+      },
+      "properties": {
+        "name_id": 3147,
+        "name": "Mangati Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.819167,
+          -36.429194
+        ]
+      },
+      "properties": {
+        "name_id": 28662,
+        "name": "Mansion House Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.695491,
+          -37.028061
+        ]
+      },
+      "properties": {
+        "name_id": 28704,
+        "name": "Manukau Harbour",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.71996,
+          -36.829611
+        ]
+      },
+      "properties": {
+        "name_id": 3219,
+        "name": "Maramaratotara Bay",
+        "status": "Official Assigned",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.791358,
+          -36.828927
+        ]
+      },
+      "properties": {
+        "name_id": 3231,
+        "name": "Mares Leg Cove",
+        "status": "Official Assigned",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.769361,
+          -36.451306
+        ]
+      },
+      "properties": {
+        "name_id": 28965,
+        "name": "Martins Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.772917,
+          -36.626917
+        ]
+      },
+      "properties": {
+        "name_id": 29094,
+        "name": "Matakatia Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.808889,
+          -36.739667
+        ]
+      },
+      "properties": {
+        "name_id": 29147,
+        "name": "Matapaua Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.410444,
+          -36.860639
+        ]
+      },
+      "properties": {
+        "name_id": 29172,
+        "name": "Matariki Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.992789,
+          -36.811801
+        ]
+      },
+      "properties": {
+        "name_id": 29160,
+        "name": "Matar\u0101hui Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.797427,
+          -36.302513
+        ]
+      },
+      "properties": {
+        "name_id": 51357,
+        "name": "Mathesons Bay",
+        "status": "Unofficial Replaced",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.043299,
+          -36.778022
+        ]
+      },
+      "properties": {
+        "name_id": 3343,
+        "name": "Mawhitipana Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.043299,
+          -36.778022
+        ]
+      },
+      "properties": {
+        "name_id": 50294,
+        "name": "Mawitipana Bay",
+        "status": "Unofficial Replaced",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.158754,
+          -36.914301
+        ]
+      },
+      "properties": {
+        "name_id": 29506,
+        "name": "McCallum Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.475083,
+          -36.759222
+        ]
+      },
+      "properties": {
+        "name_id": 29544,
+        "name": "McGregor Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.8302,
+          -36.780054
+        ]
+      },
+      "properties": {
+        "name_id": 29573,
+        "name": "McKenzie Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.930722,
+          -36.882917
+        ]
+      },
+      "properties": {
+        "name_id": 29675,
+        "name": "Mellons Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.201611,
+          -36.817833
+        ]
+      },
+      "properties": {
+        "name_id": 29684,
+        "name": "Mens Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.743167,
+          -36.809639
+        ]
+      },
+      "properties": {
+        "name_id": 29689,
+        "name": "Mercury Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.760286,
+          -36.384507
+        ]
+      },
+      "properties": {
+        "name_id": 3463,
+        "name": "Millon Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.831425,
+          -36.84697
+        ]
+      },
+      "properties": {
+        "name_id": 29943,
+        "name": "Mission Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.765194,
+          -36.412389
+        ]
+      },
+      "properties": {
+        "name_id": 61634,
+        "name": "Moanauriuri",
+        "status": "Unofficial Collected",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.362424,
+          -36.125875
+        ]
+      },
+      "properties": {
+        "name_id": 30012,
+        "name": "Moanauriuri Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.333785,
+          -36.142548
+        ]
+      },
+      "properties": {
+        "name_id": 30090,
+        "name": "Mohunga Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.779848,
+          -36.437205
+        ]
+      },
+      "properties": {
+        "name_id": 3522,
+        "name": "Moko Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.791228,
+          -36.638595
+        ]
+      },
+      "properties": {
+        "name_id": 30176,
+        "name": "Momona Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.853306,
+          -36.425778
+        ]
+      },
+      "properties": {
+        "name_id": 30250,
+        "name": "Moores Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.186495,
+          -36.896487
+        ]
+      },
+      "properties": {
+        "name_id": 30471,
+        "name": "Motunau Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.933139,
+          -36.752556
+        ]
+      },
+      "properties": {
+        "name_id": 31990,
+        "name": "Mullet Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.341981,
+          -36.478497
+        ]
+      },
+      "properties": {
+        "name_id": 61451,
+        "name": "Muriwai",
+        "status": "Unofficial Collected",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.755806,
+          -36.731145
+        ]
+      },
+      "properties": {
+        "name_id": 3896,
+        "name": "Murrays Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.800917,
+          -36.711583
+        ]
+      },
+      "properties": {
+        "name_id": 58185,
+        "name": "M\u0101hinapua",
+        "status": "Unofficial Original M\u0101ori Name",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.81354,
+          -36.938057
+        ]
+      },
+      "properties": {
+        "name_id": 3167,
+        "name": "M\u0101ngere Inlet",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.695491,
+          -37.028061
+        ]
+      },
+      "properties": {
+        "name_id": 56411,
+        "name": "M\u0101nuka",
+        "status": "Unofficial Collected",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.952962,
+          -36.718886
+        ]
+      },
+      "properties": {
+        "name_id": 28737,
+        "name": "M\u0101ori Garden Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.13852,
+          -36.929402
+        ]
+      },
+      "properties": {
+        "name_id": 58080,
+        "name": "M\u0101taitai Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.987581,
+          -36.781906
+        ]
+      },
+      "properties": {
+        "name_id": 29265,
+        "name": "M\u0101tiatia Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.321278,
+          -36.141583
+        ]
+      },
+      "properties": {
+        "name_id": 32105,
+        "name": "Nagle Cove",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.693822,
+          -37.139627
+        ]
+      },
+      "properties": {
+        "name_id": 3977,
+        "name": "Ngahere Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.726917,
+          -36.480615
+        ]
+      },
+      "properties": {
+        "name_id": 3984,
+        "name": "Ngaio Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.04865,
+          -36.202612
+        ]
+      },
+      "properties": {
+        "name_id": 3988,
+        "name": "Ngamanauraru Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.77475,
+          -36.820639
+        ]
+      },
+      "properties": {
+        "name_id": 32509,
+        "name": "Ngataringa Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.437552,
+          -36.716598
+        ]
+      },
+      "properties": {
+        "name_id": 32609,
+        "name": "Ngohitanu Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.349293,
+          -36.129432
+        ]
+      },
+      "properties": {
+        "name_id": 32688,
+        "name": "Nimaru Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.670242,
+          -36.800753
+        ]
+      },
+      "properties": {
+        "name_id": 32691,
+        "name": "Nimrod Inlet",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.172081,
+          -36.884443
+        ]
+      },
+      "properties": {
+        "name_id": 32764,
+        "name": "Nora Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.942636,
+          -36.804088
+        ]
+      },
+      "properties": {
+        "name_id": 50477,
+        "name": "North Bay",
+        "status": "Unofficial Replaced",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.827556,
+          -36.410861
+        ]
+      },
+      "properties": {
+        "name_id": 32803,
+        "name": "North Cove",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.951494,
+          -36.710623
+        ]
+      },
+      "properties": {
+        "name_id": 32809,
+        "name": "North East Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.88279,
+          -36.591843
+        ]
+      },
+      "properties": {
+        "name_id": 4070,
+        "name": "Northeast Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.761386,
+          -36.435272
+        ]
+      },
+      "properties": {
+        "name_id": 4073,
+        "name": "Northwest Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.45025,
+          -36.727387
+        ]
+      },
+      "properties": {
+        "name_id": 4091,
+        "name": "Oahuru Bay",
+        "status": "Official Assigned",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.45025,
+          -36.727387
+        ]
+      },
+      "properties": {
+        "name_id": 50486,
+        "name": "Oakura Bay",
+        "status": "Unofficial Replaced",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.669917,
+          -36.942167
+        ]
+      },
+      "properties": {
+        "name_id": 32952,
+        "name": "Oatoru Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.414111,
+          -36.853028
+        ]
+      },
+      "properties": {
+        "name_id": 33057,
+        "name": "Ohauhunga Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.043634,
+          -36.808704
+        ]
+      },
+      "properties": {
+        "name_id": 4152,
+        "name": "Okoka Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.44045,
+          -36.26439
+        ]
+      },
+      "properties": {
+        "name_id": 33423,
+        "name": "Okupu Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.810694,
+          -36.288639
+        ]
+      },
+      "properties": {
+        "name_id": 33486,
+        "name": "Omaha Cove",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.173823,
+          -36.889665
+        ]
+      },
+      "properties": {
+        "name_id": 33606,
+        "name": "Omega Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.059561,
+          -36.820841
+        ]
+      },
+      "properties": {
+        "name_id": 33615,
+        "name": "Omiha Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.765514,
+          -36.753965
+        ]
+      },
+      "properties": {
+        "name_id": 58227,
+        "name": "Onepoto",
+        "status": "Unofficial Original M\u0101ori Name",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.408111,
+          -36.852111
+        ]
+      },
+      "properties": {
+        "name_id": 33710,
+        "name": "Onepoto Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.816472,
+          -36.6405
+        ]
+      },
+      "properties": {
+        "name_id": 33711,
+        "name": "Onepoto Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.016019,
+          -36.780097
+        ]
+      },
+      "properties": {
+        "name_id": 33730,
+        "name": "Oneroa Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.36795,
+          -36.12173
+        ]
+      },
+      "properties": {
+        "name_id": 33729,
+        "name": "Oneroa Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.074389,
+          -36.784222
+        ]
+      },
+      "properties": {
+        "name_id": 33736,
+        "name": "Onetangi Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.697361,
+          -36.821333
+        ]
+      },
+      "properties": {
+        "name_id": 33738,
+        "name": "Onetaunga Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.317556,
+          -36.191389
+        ]
+      },
+      "properties": {
+        "name_id": 33742,
+        "name": "Oneura Bay / Red Cliff Cove",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.717264,
+          -36.498384
+        ]
+      },
+      "properties": {
+        "name_id": 4220,
+        "name": "Opahi Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.800917,
+          -36.711583
+        ]
+      },
+      "properties": {
+        "name_id": 33883,
+        "name": "Opito Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.166667,
+          -36.779333
+        ]
+      },
+      "properties": {
+        "name_id": 33906,
+        "name": "Opopo Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.061556,
+          -36.774944
+        ]
+      },
+      "properties": {
+        "name_id": 33908,
+        "name": "Opopoto Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.17358,
+          -36.858776
+        ]
+      },
+      "properties": {
+        "name_id": 34008,
+        "name": "Oranga Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.952813,
+          -36.721924
+        ]
+      },
+      "properties": {
+        "name_id": 34010,
+        "name": "Orange Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.149556,
+          -36.843028
+        ]
+      },
+      "properties": {
+        "name_id": 34035,
+        "name": "Orapiu Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.083706,
+          -36.173462
+        ]
+      },
+      "properties": {
+        "name_id": 4238,
+        "name": "Orau Cove",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.826583,
+          -36.8655
+        ]
+      },
+      "properties": {
+        "name_id": 34171,
+        "name": "Orua Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.335826,
+          -36.132541
+        ]
+      },
+      "properties": {
+        "name_id": 34201,
+        "name": "Oruapure Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.142009,
+          -36.847189
+        ]
+      },
+      "properties": {
+        "name_id": 34299,
+        "name": "Otakawhe Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.726184,
+          -36.513632
+        ]
+      },
+      "properties": {
+        "name_id": 4296,
+        "name": "Otarawao Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.441761,
+          -36.610398
+        ]
+      },
+      "properties": {
+        "name_id": 34483,
+        "name": "Otautu Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.718564,
+          -36.503774
+        ]
+      },
+      "properties": {
+        "name_id": 4322,
+        "name": "Otuawaea Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.886261,
+          -37.062598
+        ]
+      },
+      "properties": {
+        "name_id": 35004,
+        "name": "Pahurehure Inlet",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.849118,
+          -36.905317
+        ]
+      },
+      "properties": {
+        "name_id": 35201,
+        "name": "Panmure Basin",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.442667,
+          -36.808806
+        ]
+      },
+      "properties": {
+        "name_id": 35235,
+        "name": "Papakarahi Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.780278,
+          -36.60475
+        ]
+      },
+      "properties": {
+        "name_id": 35436,
+        "name": "Parapara Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.163916,
+          -36.825845
+        ]
+      },
+      "properties": {
+        "name_id": 35641,
+        "name": "Pasadena Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.158305,
+          -36.832303
+        ]
+      },
+      "properties": {
+        "name_id": 35714,
+        "name": "Patio Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.660111,
+          -36.953917
+        ]
+      },
+      "properties": {
+        "name_id": 35754,
+        "name": "Paturoa Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.807887,
+          -36.637952
+        ]
+      },
+      "properties": {
+        "name_id": 35796,
+        "name": "Peachgrove Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.136823,
+          -36.843812
+        ]
+      },
+      "properties": {
+        "name_id": 35806,
+        "name": "Pearl Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.6509,
+          -36.964716
+        ]
+      },
+      "properties": {
+        "name_id": 35918,
+        "name": "Perkins Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.773534,
+          -36.441547
+        ]
+      },
+      "properties": {
+        "name_id": 4597,
+        "name": "Picnic Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.098154,
+          -36.784648
+        ]
+      },
+      "properties": {
+        "name_id": 36014,
+        "name": "Piemelon Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.097111,
+          -36.831722
+        ]
+      },
+      "properties": {
+        "name_id": 36187,
+        "name": "Pip\u012btewai Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.529972,
+          -36.551278
+        ]
+      },
+      "properties": {
+        "name_id": 36341,
+        "name": "Pohatuwhakairi Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.791591,
+          -36.742367
+        ]
+      },
+      "properties": {
+        "name_id": 58208,
+        "name": "Pokoharu",
+        "status": "Unofficial Original M\u0101ori Name",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.413111,
+          -36.484556
+        ]
+      },
+      "properties": {
+        "name_id": 36446,
+        "name": "Poley Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.749998,
+          -36.624425
+        ]
+      },
+      "properties": {
+        "name_id": 36449,
+        "name": "Polkinghornes Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.169714,
+          -36.860413
+        ]
+      },
+      "properties": {
+        "name_id": 36549,
+        "name": "Poroaki Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.317361,
+          -36.157972
+        ]
+      },
+      "properties": {
+        "name_id": 36571,
+        "name": "Port Abercrombie",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.462611,
+          -36.517028
+        ]
+      },
+      "properties": {
+        "name_id": 36576,
+        "name": "Port Charles",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.344444,
+          -36.182361
+        ]
+      },
+      "properties": {
+        "name_id": 36580,
+        "name": "Port Fitzroy",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.341981,
+          -36.478497
+        ]
+      },
+      "properties": {
+        "name_id": 36584,
+        "name": "Port Jackson",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.522056,
+          -36.556028
+        ]
+      },
+      "properties": {
+        "name_id": 36642,
+        "name": "Potiki Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.778348,
+          -36.386617
+        ]
+      },
+      "properties": {
+        "name_id": 4765,
+        "name": "Prospect Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.716453,
+          -36.610719
+        ]
+      },
+      "properties": {
+        "name_id": 4771,
+        "name": "Puawai Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.701258,
+          -35.967666
+        ]
+      },
+      "properties": {
+        "name_id": 4782,
+        "name": "Pukanui Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.699844,
+          -36.479595
+        ]
+      },
+      "properties": {
+        "name_id": 4783,
+        "name": "Pukapuka Inlet",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.946137,
+          -36.727804
+        ]
+      },
+      "properties": {
+        "name_id": 36366,
+        "name": "P\u014dhutukawa Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.147303,
+          -36.844918
+        ]
+      },
+      "properties": {
+        "name_id": 36368,
+        "name": "P\u014dhutukawa Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.997529,
+          -36.878255
+        ]
+      },
+      "properties": {
+        "name_id": 36367,
+        "name": "P\u014dhutukawa Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.47182,
+          -36.305674
+        ]
+      },
+      "properties": {
+        "name_id": 37502,
+        "name": "P\u016briri Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.033556,
+          -36.802056
+        ]
+      },
+      "properties": {
+        "name_id": 37534,
+        "name": "P\u016btaki Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.036414,
+          -36.807586
+        ]
+      },
+      "properties": {
+        "name_id": 37555,
+        "name": "P\u016btiki Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.476246,
+          -36.312499
+        ]
+      },
+      "properties": {
+        "name_id": 61487,
+        "name": "Rangit\u0101whiri",
+        "status": "Unofficial Collected",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.410944,
+          -36.088889
+        ]
+      },
+      "properties": {
+        "name_id": 38013,
+        "name": "Rangiwhakaea Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.401111,
+          -36.256472
+        ]
+      },
+      "properties": {
+        "name_id": 38050,
+        "name": "Rapid Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.358558,
+          -36.165968
+        ]
+      },
+      "properties": {
+        "name_id": 38072,
+        "name": "Rarohara Bay / Ungunu Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.520722,
+          -36.538833
+        ]
+      },
+      "properties": {
+        "name_id": 38156,
+        "name": "Rauporoa Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.823667,
+          -36.729
+        ]
+      },
+      "properties": {
+        "name_id": 38218,
+        "name": "Red Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.954722,
+          -36.71425
+        ]
+      },
+      "properties": {
+        "name_id": 38224,
+        "name": "Red Bullock Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.713531,
+          -35.971097
+        ]
+      },
+      "properties": {
+        "name_id": 5047,
+        "name": "Reischek Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.048361,
+          -36.7755
+        ]
+      },
+      "properties": {
+        "name_id": 38373,
+        "name": "Repo Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.786444,
+          -36.592056
+        ]
+      },
+      "properties": {
+        "name_id": 38643,
+        "name": "Rocky Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.06311,
+          -36.824595
+        ]
+      },
+      "properties": {
+        "name_id": 38644,
+        "name": "Rocky Bay / Whakanewha Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.541,
+          -36.3185
+        ]
+      },
+      "properties": {
+        "name_id": 38795,
+        "name": "Rosalie Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.476338,
+          -36.328593
+        ]
+      },
+      "properties": {
+        "name_id": 38814,
+        "name": "Ross Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.752308,
+          -36.721485
+        ]
+      },
+      "properties": {
+        "name_id": 56118,
+        "name": "Rothesay Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.440962,
+          -36.503708
+        ]
+      },
+      "properties": {
+        "name_id": 38974,
+        "name": "Rowner Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.167102,
+          -36.741376
+        ]
+      },
+      "properties": {
+        "name_id": 39157,
+        "name": "Ruruwhango Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.856576,
+          -36.849751
+        ]
+      },
+      "properties": {
+        "name_id": 39271,
+        "name": "Saint Heliers Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.748457,
+          -36.841437
+        ]
+      },
+      "properties": {
+        "name_id": 39283,
+        "name": "Saint Marys Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.91473,
+          -36.744754
+        ]
+      },
+      "properties": {
+        "name_id": 39370,
+        "name": "Sandy Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.791591,
+          -36.742367
+        ]
+      },
+      "properties": {
+        "name_id": 39376,
+        "name": "Sandy Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.703083,
+          -36.92857
+        ]
+      },
+      "properties": {
+        "name_id": 61723,
+        "name": "Sandy Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.95225,
+          -36.724667
+        ]
+      },
+      "properties": {
+        "name_id": 39371,
+        "name": "Sandy Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.499615,
+          -36.338165
+        ]
+      },
+      "properties": {
+        "name_id": 39374,
+        "name": "Sandy Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.028169,
+          -36.77989
+        ]
+      },
+      "properties": {
+        "name_id": 39372,
+        "name": "Sandy Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.460083,
+          -36.524778
+        ]
+      },
+      "properties": {
+        "name_id": 39375,
+        "name": "Sandy Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.123608,
+          -36.846699
+        ]
+      },
+      "properties": {
+        "name_id": 39373,
+        "name": "Sandy Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.77225,
+          -36.44025
+        ]
+      },
+      "properties": {
+        "name_id": 39463,
+        "name": "Scandretts Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.831917,
+          -36.427056
+        ]
+      },
+      "properties": {
+        "name_id": 39483,
+        "name": "School House Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.449083,
+          -36.309306
+        ]
+      },
+      "properties": {
+        "name_id": 39486,
+        "name": "Schooner Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.198083,
+          -36.897333
+        ]
+      },
+      "properties": {
+        "name_id": 39608,
+        "name": "Second Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.422728,
+          -36.499544
+        ]
+      },
+      "properties": {
+        "name_id": 39705,
+        "name": "Shag Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.437982,
+          -36.308774
+        ]
+      },
+      "properties": {
+        "name_id": 39711,
+        "name": "Shag Harbour",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.827417,
+          -36.426389
+        ]
+      },
+      "properties": {
+        "name_id": 39760,
+        "name": "Shark Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.006806,
+          -36.877917
+        ]
+      },
+      "properties": {
+        "name_id": 39817,
+        "name": "Shelly Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.490167,
+          -36.32
+        ]
+      },
+      "properties": {
+        "name_id": 39900,
+        "name": "Shoal Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.76701,
+          -36.810816
+        ]
+      },
+      "properties": {
+        "name_id": 39899,
+        "name": "Shoal Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.709077,
+          -35.97026
+        ]
+      },
+      "properties": {
+        "name_id": 5392,
+        "name": "Sibson Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.164833,
+          -36.823944
+        ]
+      },
+      "properties": {
+        "name_id": 39945,
+        "name": "Silver Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.432341,
+          -36.286909
+        ]
+      },
+      "properties": {
+        "name_id": 5427,
+        "name": "Smiths Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.3295,
+          -36.199
+        ]
+      },
+      "properties": {
+        "name_id": 40147,
+        "name": "Smokehouse Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.696026,
+          -36.813611
+        ]
+      },
+      "properties": {
+        "name_id": 40230,
+        "name": "Soldiers Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.834583,
+          -36.442306
+        ]
+      },
+      "properties": {
+        "name_id": 40287,
+        "name": "South Cove",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.779583,
+          -36.827481
+        ]
+      },
+      "properties": {
+        "name_id": 40538,
+        "name": "Stanley Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.735709,
+          -36.618543
+        ]
+      },
+      "properties": {
+        "name_id": 40550,
+        "name": "Stanmore Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.930194,
+          -36.746528
+        ]
+      },
+      "properties": {
+        "name_id": 40570,
+        "name": "Station Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.697477,
+          -35.957397
+        ]
+      },
+      "properties": {
+        "name_id": 5566,
+        "name": "Stead Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.793587,
+          -36.83108
+        ]
+      },
+      "properties": {
+        "name_id": 5593,
+        "name": "Stingray Bay",
+        "status": "Official Assigned",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.826667,
+          -36.418194
+        ]
+      },
+      "properties": {
+        "name_id": 40677,
+        "name": "Stockyard Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.423667,
+          -36.508833
+        ]
+      },
+      "properties": {
+        "name_id": 40709,
+        "name": "Stony Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.669143,
+          -36.787132
+        ]
+      },
+      "properties": {
+        "name_id": 56113,
+        "name": "Sunderland Cove",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.991511,
+          -36.880339
+        ]
+      },
+      "properties": {
+        "name_id": 40914,
+        "name": "Sunkist Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.680847,
+          -36.788933
+        ]
+      },
+      "properties": {
+        "name_id": 40928,
+        "name": "Sunset Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.849306,
+          -36.419972
+        ]
+      },
+      "properties": {
+        "name_id": 41010,
+        "name": "Swansea Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.670944,
+          -36.797778
+        ]
+      },
+      "properties": {
+        "name_id": 54920,
+        "name": "Tahingamanu Bay",
+        "status": "Official Altered",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.565444,
+          -36.613694
+        ]
+      },
+      "properties": {
+        "name_id": 41192,
+        "name": "Taiharuru Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.515392,
+          -37.099816
+        ]
+      },
+      "properties": {
+        "name_id": 5711,
+        "name": "Tainui",
+        "status": "Official Assigned",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.019217,
+          -36.810649
+        ]
+      },
+      "properties": {
+        "name_id": 5740,
+        "name": "Takirau Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.820268,
+          -36.740419
+        ]
+      },
+      "properties": {
+        "name_id": 58187,
+        "name": "Takototahi",
+        "status": "Unofficial Original M\u0101ori Name",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.942636,
+          -36.804088
+        ]
+      },
+      "properties": {
+        "name_id": 5746,
+        "name": "Takutairaroa Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.047606,
+          -36.819922
+        ]
+      },
+      "properties": {
+        "name_id": 5755,
+        "name": "Tanerore Cove",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.8263,
+          -36.738675
+        ]
+      },
+      "properties": {
+        "name_id": 58186,
+        "name": "Tauk\u0101nihi",
+        "status": "Unofficial Original M\u0101ori Name",
+        "land_district": "",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.478737,
+          -36.322339
+        ]
+      },
+      "properties": {
+        "name_id": 42130,
+        "name": "Taylors Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.045996,
+          -36.81995
+        ]
+      },
+      "properties": {
+        "name_id": 5903,
+        "name": "Te Akau o Hine",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.074935,
+          -36.178121
+        ]
+      },
+      "properties": {
+        "name_id": 5906,
+        "name": "Te Ananuiarau Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.824193,
+          -36.616216
+        ]
+      },
+      "properties": {
+        "name_id": 42320,
+        "name": "Te Haruhi Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.57375,
+          -36.655472
+        ]
+      },
+      "properties": {
+        "name_id": 42490,
+        "name": "Te Kapoai Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.524667,
+          -36.570056
+        ]
+      },
+      "properties": {
+        "name_id": 42504,
+        "name": "Te Karaka Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.844778,
+          -36.962361
+        ]
+      },
+      "properties": {
+        "name_id": 42525,
+        "name": "Te Karo Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.179065,
+          -36.835816
+        ]
+      },
+      "properties": {
+        "name_id": 42553,
+        "name": "Te Kawau Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.797427,
+          -36.302513
+        ]
+      },
+      "properties": {
+        "name_id": 7542,
+        "name": "Te Kohuroa / Mathesons Bay",
+        "status": "Official Altered",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.798583,
+          -36.606583
+        ]
+      },
+      "properties": {
+        "name_id": 42620,
+        "name": "Te Koru Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.432139,
+          -36.825833
+        ]
+      },
+      "properties": {
+        "name_id": 42629,
+        "name": "Te Kouma Harbour",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.499393,
+          -36.975391
+        ]
+      },
+      "properties": {
+        "name_id": 5995,
+        "name": "Te Mata Bay",
+        "status": "Official Assigned",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.130387,
+          -36.839459
+        ]
+      },
+      "properties": {
+        "name_id": 42742,
+        "name": "Te Matuku Bay / McLeods Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.984572,
+          -36.790918
+        ]
+      },
+      "properties": {
+        "name_id": 42760,
+        "name": "Te Miro Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.657976,
+          -36.788
+        ]
+      },
+      "properties": {
+        "name_id": 42808,
+        "name": "Te Okoriki Inlet",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.77958,
+          -36.267861
+        ]
+      },
+      "properties": {
+        "name_id": 43045,
+        "name": "Te Rere Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.353173,
+          -36.110409
+        ]
+      },
+      "properties": {
+        "name_id": 43090,
+        "name": "Te Roto Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.834361,
+          -36.629333
+        ]
+      },
+      "properties": {
+        "name_id": 43339,
+        "name": "Te Whanga Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.350278,
+          -36.118889
+        ]
+      },
+      "properties": {
+        "name_id": 61444,
+        "name": "Te Whanga-o-Motairehe",
+        "status": "Unofficial Collected",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.410944,
+          -36.088889
+        ]
+      },
+      "properties": {
+        "name_id": 55506,
+        "name": "Te Whanga-o-Rangiwhakaea",
+        "status": "Unofficial Collected",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.344444,
+          -36.182361
+        ]
+      },
+      "properties": {
+        "name_id": 61485,
+        "name": "Te Whanga-o-Rarohara",
+        "status": "Unofficial Collected",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.743167,
+          -36.809639
+        ]
+      },
+      "properties": {
+        "name_id": 58215,
+        "name": "Te Whanganui-a-Hei",
+        "status": "Unofficial Original M\u0101ori Name",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.999111,
+          -36.8055
+        ]
+      },
+      "properties": {
+        "name_id": 43346,
+        "name": "Te Wharau Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.033783,
+          -36.815376
+        ]
+      },
+      "properties": {
+        "name_id": 43369,
+        "name": "Te Whau Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.697556,
+          -36.849167
+        ]
+      },
+      "properties": {
+        "name_id": 61462,
+        "name": "Te Whitianga-a-Kupe",
+        "status": "Unofficial Collected",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.775956,
+          -36.748747
+        ]
+      },
+      "properties": {
+        "name_id": 58188,
+        "name": "Te W\u0101hirore",
+        "status": "Unofficial Original M\u0101ori Name",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.493278,
+          -36.119942
+        ]
+      },
+      "properties": {
+        "name_id": 43595,
+        "name": "The Cove",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.201083,
+          -36.888194
+        ]
+      },
+      "properties": {
+        "name_id": 43875,
+        "name": "Third Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.777573,
+          -36.777124
+        ]
+      },
+      "properties": {
+        "name_id": 43927,
+        "name": "Thorne Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.523034,
+          -37.062621
+        ]
+      },
+      "properties": {
+        "name_id": 58237,
+        "name": "Thornton Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.784361,
+          -36.636917
+        ]
+      },
+      "properties": {
+        "name_id": 44225,
+        "name": "Titree Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.754528,
+          -36.706917
+        ]
+      },
+      "properties": {
+        "name_id": 44462,
+        "name": "Torbay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.36297,
+          -36.115758
+        ]
+      },
+      "properties": {
+        "name_id": 44468,
+        "name": "Torehangina Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.795794,
+          -36.312895
+        ]
+      },
+      "properties": {
+        "name_id": 6373,
+        "name": "Torkington Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.806889,
+          -36.830083
+        ]
+      },
+      "properties": {
+        "name_id": 44498,
+        "name": "Torpedo Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.476246,
+          -36.312499
+        ]
+      },
+      "properties": {
+        "name_id": 44703,
+        "name": "Tryphena Harbour",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.476498,
+          -36.743114
+        ]
+      },
+      "properties": {
+        "name_id": 44753,
+        "name": "Tucks Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.44461,
+          -36.646002
+        ]
+      },
+      "properties": {
+        "name_id": 44805,
+        "name": "Tukituki Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.199861,
+          -36.936889
+        ]
+      },
+      "properties": {
+        "name_id": 45052,
+        "name": "Tuturau Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.821528,
+          -36.427917
+        ]
+      },
+      "properties": {
+        "name_id": 45102,
+        "name": "Two House Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.002167,
+          -36.877139
+        ]
+      },
+      "properties": {
+        "name_id": 45379,
+        "name": "View Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.836333,
+          -36.396417
+        ]
+      },
+      "properties": {
+        "name_id": 45404,
+        "name": "Vivian Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.720656,
+          -35.970357
+        ]
+      },
+      "properties": {
+        "name_id": 6602,
+        "name": "Wahine Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.877426,
+          -36.875386
+        ]
+      },
+      "properties": {
+        "name_id": 6606,
+        "name": "Wai o Taiki Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.757567,
+          -36.623477
+        ]
+      },
+      "properties": {
+        "name_id": 45549,
+        "name": "Waiau Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.475263,
+          -36.787104
+        ]
+      },
+      "properties": {
+        "name_id": 57538,
+        "name": "Waiaua",
+        "status": "Unofficial Collected",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.933604,
+          -36.810116
+        ]
+      },
+      "properties": {
+        "name_id": 6627,
+        "name": "Waihaorangatahi Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.053832,
+          -36.773331
+        ]
+      },
+      "properties": {
+        "name_id": 45636,
+        "name": "Waiheke Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.298417,
+          -37.041389
+        ]
+      },
+      "properties": {
+        "name_id": 45684,
+        "name": "Waihihi Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.925767,
+          -36.73743
+        ]
+      },
+      "properties": {
+        "name_id": 45832,
+        "name": "Waikalabubu Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.810667,
+          -36.379444
+        ]
+      },
+      "properties": {
+        "name_id": 45903,
+        "name": "Waikauri Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.527917,
+          -36.595306
+        ]
+      },
+      "properties": {
+        "name_id": 45926,
+        "name": "Waikawau Bay",
+        "status": "Official Approved",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.158944,
+          -36.799528
+        ]
+      },
+      "properties": {
+        "name_id": 46020,
+        "name": "Waikopou Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.161603,
+          -36.830716
+        ]
+      },
+      "properties": {
+        "name_id": 46024,
+        "name": "Waikorariki Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.36467,
+          -36.122484
+        ]
+      },
+      "properties": {
+        "name_id": 58132,
+        "name": "Waik\u0101kahu Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.7345,
+          -36.935917
+        ]
+      },
+      "properties": {
+        "name_id": 46064,
+        "name": "Waik\u014dwhai Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.09953,
+          -36.828193
+        ]
+      },
+      "properties": {
+        "name_id": 46140,
+        "name": "Waimanga Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.098265,
+          -36.171468
+        ]
+      },
+      "properties": {
+        "name_id": 6705,
+        "name": "Waimaomao Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.606889,
+          -36.695
+        ]
+      },
+      "properties": {
+        "name_id": 46338,
+        "name": "Wainuiototo Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.477323,
+          -36.80498
+        ]
+      },
+      "properties": {
+        "name_id": 46525,
+        "name": "Waipapa Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.462889,
+          -36.157917
+        ]
+      },
+      "properties": {
+        "name_id": 46524,
+        "name": "Waipapa Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.339222,
+          -36.212556
+        ]
+      },
+      "properties": {
+        "name_id": 46754,
+        "name": "Wairahi Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.159007,
+          -36.793871
+        ]
+      },
+      "properties": {
+        "name_id": 46844,
+        "name": "Wairere Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.128754,
+          -36.936699
+        ]
+      },
+      "properties": {
+        "name_id": 46893,
+        "name": "Wairoa Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.754944,
+          -36.759972
+        ]
+      },
+      "properties": {
+        "name_id": 46989,
+        "name": "Waitaia Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.146762,
+          -36.938737
+        ]
+      },
+      "properties": {
+        "name_id": 47109,
+        "name": "Waitawa Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.68455,
+          -36.827871
+        ]
+      },
+      "properties": {
+        "name_id": 47139,
+        "name": "Waitemat\u0101 Harbour",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.446336,
+          -36.662748
+        ]
+      },
+      "properties": {
+        "name_id": 47151,
+        "name": "Waitete Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.187858,
+          -36.775573
+        ]
+      },
+      "properties": {
+        "name_id": 47172,
+        "name": "Wait\u012b Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.197169,
+          -36.935629
+        ]
+      },
+      "properties": {
+        "name_id": 47173,
+        "name": "Wait\u012b Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.795964,
+          -36.269457
+        ]
+      },
+      "properties": {
+        "name_id": 60089,
+        "name": "Wakat\u016bwhenua",
+        "status": "Unofficial Collected",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.652083,
+          -36.790306
+        ]
+      },
+      "properties": {
+        "name_id": 47403,
+        "name": "Wallace Inlet",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.748107,
+          -36.393055
+        ]
+      },
+      "properties": {
+        "name_id": 6880,
+        "name": "Wanns Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.620885,
+          -36.721728
+        ]
+      },
+      "properties": {
+        "name_id": 58161,
+        "name": "Waokauri",
+        "status": "Unofficial Original M\u0101ori Name",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.725835,
+          -36.937107
+        ]
+      },
+      "properties": {
+        "name_id": 47585,
+        "name": "Wattle Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.740472,
+          -36.933333
+        ]
+      },
+      "properties": {
+        "name_id": 47702,
+        "name": "Wesley Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.942055,
+          -36.718774
+        ]
+      },
+      "properties": {
+        "name_id": 47709,
+        "name": "West Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.744,
+          -36.838083
+        ]
+      },
+      "properties": {
+        "name_id": 47772,
+        "name": "Westhaven",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.807496,
+          -36.855911
+        ]
+      },
+      "properties": {
+        "name_id": 55839,
+        "name": "Whakatakataka Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.79725,
+          -36.640111
+        ]
+      },
+      "properties": {
+        "name_id": 48027,
+        "name": "Whaler Cove",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.810694,
+          -36.288639
+        ]
+      },
+      "properties": {
+        "name_id": 61643,
+        "name": "Whanga-o-Maha",
+        "status": "Unofficial Collected",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.76763,
+          -36.753633
+        ]
+      },
+      "properties": {
+        "name_id": 58228,
+        "name": "Whanga-o-Tiki",
+        "status": "Unofficial Original M\u0101ori Name",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.464453,
+          -36.614196
+        ]
+      },
+      "properties": {
+        "name_id": 6999,
+        "name": "Whangaahei Bay",
+        "status": "Official Assigned",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.39524,
+          -36.248066
+        ]
+      },
+      "properties": {
+        "name_id": 48122,
+        "name": "Whangaparapara Harbour",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.714446,
+          -36.585809
+        ]
+      },
+      "properties": {
+        "name_id": 48116,
+        "name": "Whangapar\u0101oa Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.633583,
+          -36.740472
+        ]
+      },
+      "properties": {
+        "name_id": 48135,
+        "name": "Whangapoua Harbour",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.768861,
+          -36.325222
+        ]
+      },
+      "properties": {
+        "name_id": 48163,
+        "name": "Whangateau Harbour",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.471,
+          -36.160472
+        ]
+      },
+      "properties": {
+        "name_id": 48167,
+        "name": "Whangaw\u0101hia Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.775806,
+          -36.699333
+        ]
+      },
+      "properties": {
+        "name_id": 48173,
+        "name": "Whaorei Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.039633,
+          -36.811205
+        ]
+      },
+      "properties": {
+        "name_id": 7033,
+        "name": "Wharetana Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.115636,
+          -36.846697
+        ]
+      },
+      "properties": {
+        "name_id": 48576,
+        "name": "Whites Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.697556,
+          -36.849167
+        ]
+      },
+      "properties": {
+        "name_id": 48590,
+        "name": "Whitianga Harbour",
+        "status": "Official Approved",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.42484,
+          -36.886872
+        ]
+      },
+      "properties": {
+        "name_id": 48678,
+        "name": "Wilson Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.696535,
+          -35.954211
+        ]
+      },
+      "properties": {
+        "name_id": 7115,
+        "name": "Wilson Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.757,
+          -36.699056
+        ]
+      },
+      "properties": {
+        "name_id": 48752,
+        "name": "Winstones Cove",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.667008,
+          -36.944933
+        ]
+      },
+      "properties": {
+        "name_id": 48791,
+        "name": "Wood Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.107133,
+          -36.776289
+        ]
+      },
+      "properties": {
+        "name_id": 48825,
+        "name": "Woodlands Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.518889,
+          -37.074139
+        ]
+      },
+      "properties": {
+        "name_id": 48834,
+        "name": "Woods Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.081728,
+          -36.836044
+        ]
+      },
+      "properties": {
+        "name_id": 48838,
+        "name": "Woodside Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.94391,
+          -36.715059
+        ]
+      },
+      "properties": {
+        "name_id": 48843,
+        "name": "Woody Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.451333,
+          -36.787333
+        ]
+      },
+      "properties": {
+        "name_id": 48859,
+        "name": "Woolshed Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.38843,
+          -36.255414
+        ]
+      },
+      "properties": {
+        "name_id": 51296,
+        "name": "Wreck Bay",
+        "status": "Unofficial Replaced",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.464111,
+          -36.761667
+        ]
+      },
+      "properties": {
+        "name_id": 48900,
+        "name": "Wyuna Bay",
+        "status": "Unofficial Recorded",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.44045,
+          -36.26439
+        ]
+      },
+      "properties": {
+        "name_id": 61448,
+        "name": "\u014c-Kupe-Mai-Tawhiti",
+        "status": "Unofficial Collected",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.035835,
+          -36.812919
+        ]
+      },
+      "properties": {
+        "name_id": 4092,
+        "name": "\u014cakura Bay",
+        "status": "Official Assigned",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.469245,
+          -36.734464
+        ]
+      },
+      "properties": {
+        "name_id": 32937,
+        "name": "\u014camaru Bay",
+        "status": "Official Approved",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.950834,
+          -36.817514
+        ]
+      },
+      "properties": {
+        "name_id": 59785,
+        "name": "\u014chinerau Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.813306,
+          -36.848444
+        ]
+      },
+      "properties": {
+        "name_id": 33217,
+        "name": "\u014ckahu Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.8107,
+          -36.615723
+        ]
+      },
+      "properties": {
+        "name_id": 33394,
+        "name": "\u014ckoromai Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.827833,
+          -36.327306
+        ]
+      },
+      "properties": {
+        "name_id": 33485,
+        "name": "\u014cmaha Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.149917,
+          -36.835833
+        ]
+      },
+      "properties": {
+        "name_id": 33568,
+        "name": "\u014cmaru Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.441917,
+          -36.147944
+        ]
+      },
+      "properties": {
+        "name_id": 33504,
+        "name": "\u014cm\u0101hungaiti Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.500333,
+          -36.262472
+        ]
+      },
+      "properties": {
+        "name_id": 34212,
+        "name": "\u014cruawharo Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.366342,
+          -36.116783
+        ]
+      },
+      "properties": {
+        "name_id": 34211,
+        "name": "\u014cruawharo Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.81315,
+          -36.867149
+        ]
+      },
+      "properties": {
+        "name_id": 33997,
+        "name": "\u014cr\u0101kei Basin",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.843111,
+          -36.954194
+        ]
+      },
+      "properties": {
+        "name_id": 34419,
+        "name": "\u014ctara Bay",
+        "status": "Official Approved",
+        "land_district": "South Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.994778,
+          -36.772306
+        ]
+      },
+      "properties": {
+        "name_id": 34823,
+        "name": "\u014cwhanake Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.14625,
+          -36.763278
+        ]
+      },
+      "properties": {
+        "name_id": 34853,
+        "name": "\u014cwhiti Bay",
+        "status": "Official Approved",
+        "land_district": "North Auckland",
+        "source": "LINZ NZGB Gazetteer (CC BY 4.0)"
+      }
+    }
+  ]
+}
