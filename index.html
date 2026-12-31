@@ -225,7 +225,7 @@
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script>
-    const DATA_URL = "data/hauraki_gulf_bays_with_wind_data.geojson";
+    const DATA_URL = "data/hauraki_gulf_bays_with_wind_data_stations.geojson";
     const OVERRIDE_KEY = "leeward_arc_overrides_v3";
     const LINZ_KEY_STORAGE = "leeward_linz_api_key";
     const LINZ_SET_STORAGE = "leeward_linz_tileset";
@@ -259,17 +259,18 @@
     function buildLinzLayer(apiKey, tileset) {
       const cleanKey = (apiKey || "").trim();
       if (!cleanKey) return null;
-      const set = tileset === "topographic" ? "topographic" : "aerial";
-      const ext = set === "topographic" ? "png" : "webp";
-      const url = `https://basemaps.linz.govt.nz/v1/tiles/${set}/3857/{z}/{x}/{y}.${ext}?api=${encodeURIComponent(cleanKey)}`;
+      const isTopo = tileset === "topographic" || tileset === "topo-raster";
+      const set = isTopo ? "topo-raster" : "aerial";
+      const ext = isTopo ? "webp" : "webp";
+      const url = `https://basemaps.linz.govt.nz/v1/tiles/${set}/WebMercatorQuad/{z}/{x}/{y}.${ext}?api=${encodeURIComponent(cleanKey)}`;
       const tl = L.tileLayer(url, {
-        maxZoom: 20,
+        maxZoom: isTopo ? 18 : 20,
         attribution: "&copy; LINZ CC BY 4.0"
       });
       tl.on("tileerror", () => {
         linzErrorCount += 1;
         if (linzErrorCount === 1) {
-          setLinzStatus("LINZ tile error (check key / 90-day expiry)");
+          setLinzStatus(`LINZ ${set} tile error (check key type / network tab for HTTP status)`);
         }
       });
       tl.on("tileload", () => {
